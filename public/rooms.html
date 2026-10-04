@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>THE SHIAORA | Rooms</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        .room-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding: 20px 40px 60px;
+        }
+
+        .room-card {
+            width: 330px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+            transition: 0.4s;
+            text-align: center;
+        }
+
+        .room-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .room-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .room-info {
+            padding: 20px;
+        }
+
+        .room-info h2 {
+            margin-bottom: 10px;
+        }
+
+        .room-info p {
+            margin: 8px 0;
+        }
+
+        .discount {
+            color: #b8860b;
+            font-weight: bold;
+        }
+
+        .final-price {
+            font-weight: bold;
+        }
+
+        .availability-box {
+            margin: 15px 0;
+            padding: 12px;
+            background: #f7f7f7;
+            border-radius: 10px;
+        }
+
+        .available-count {
+            color: #16a34a;
+            font-weight: bold;
+        }
+
+        .allotted-count {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        .room-btn {
+            display: inline-block;
+            padding: 11px 25px;
+            margin-top: 10px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+        .room-btn:hover {
+            background: #b8860b;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            THE SHIAORA
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="/rooms">Rooms</a>
+
+            <a href="booking.html">Booking</a>
+
+            <a href="restaurant.html">Food Menu</a>
+
+            <a href="login.html">Login</a>
+
+        </nav>
+
+    </header>
+
+
+    <section class="rooms-section">
+
+        <h1>Our Rooms</h1>
+
+        <p class="section-subtitle">
+            Choose your preferred room at THE SHIAORA.
+        </p>
+
+
+        <div class="room-container">
+
+
+            <div class="room-card">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA9LO76cIwZahsQW-_kUT1X--_KBmVTNPVM4ZF5nylxw&s=10">
+
+                <div class="room-info">
+
+                    <h2>Single Room</h2>
+
+                    <p>₹1,500 / Night</p>
+
+                    <p class="discount">
+                        10% Discount
+                    </p>
+
+                    <p class="final-price">
+                        Final Price: ₹1,350 / Night
+                    </p>
+
+                    <div class="availability-box">
+
+                        <p class="available-count">
+                            ● Available:
+                            <span id="singleAvailable">5</span>
+                        </p>
+
+                        <p class="allotted-count">
+                            ● Allotted:
+                            <span id="singleAllotted">0</span>
+                        </p>
+
+                        <p>
+                            Total Rooms: 5
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html"
+                       class="room-btn">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="room-card">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYM9tMyh9-2PP1_ZKCeg6_J3D5pX65TyyZRJOTvPdJNA&s=10">
+
+                <div class="room-info">
+
+                    <h2>Double Room</h2>
+
+                    <p>₹2,500 / Night</p>
+
+                    <p class="discount">
+                        15% Discount
+                    </p>
+
+                    <p class="final-price">
+                        Final Price: ₹2,125 / Night
+                    </p>
+
+                    <div class="availability-box">
+
+                        <p class="available-count">
+                            ● Available:
+                            <span id="doubleAvailable">5</span>
+                        </p>
+
+                        <p class="allotted-count">
+                            ● Allotted:
+                            <span id="doubleAllotted">0</span>
+                        </p>
+
+                        <p>
+                            Total Rooms: 5
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html"
+                       class="room-btn">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="room-card">
+
+                <img src="https://img.magnific.com/premium-photo/luxury-hotel-room-with-bed-wall-color-light-white-gold_1173099-25689.jpg?semt=ais_hybrid&w=740&q=80">
+
+                <div class="room-info">
+
+                    <h2>Deluxe Room</h2>
+
+                    <p>₹4,000 / Night</p>
+
+                    <p class="discount">
+                        20% Discount
+                    </p>
+
+                    <p class="final-price">
+                        Final Price: ₹3,200 / Night
+                    </p>
+
+                    <div class="availability-box">
+
+                        <p class="available-count">
+                            ● Available:
+                            <span id="deluxeAvailable">5</span>
+                        </p>
+
+                        <p class="allotted-count">
+                            ● Allotted:
+                            <span id="deluxeAllotted">0</span>
+                        </p>
+
+                        <p>
+                            Total Rooms: 5
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html"
+                       class="room-btn">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 THE SHIAORA |
+            Hotel Management System
+        </p>
+
+    </footer>
+
+    <script>
+fetch("/api/rooms")
+    .then(response => response.json())
+    .then(rooms => {
+
+        const singleRooms =
+            rooms.filter(room => room.name === "Single Room");
+
+        const doubleRooms =
+            rooms.filter(room => room.name === "Double Room");
+
+        const deluxeRooms =
+            rooms.filter(room => room.name === "Deluxe Room");
+
+        const singleAvailable =
+            singleRooms.filter(room => room.status === "Available").length;
+
+        const singleAllotted =
+            singleRooms.filter(room => room.status === "Allotted").length;
+
+        const doubleAvailable =
+            doubleRooms.filter(room => room.status === "Available").length;
+
+        const doubleAllotted =
+            doubleRooms.filter(room => room.status === "Allotted").length;
+
+        const deluxeAvailable =
+            deluxeRooms.filter(room => room.status === "Available").length;
+
+        const deluxeAllotted =
+            deluxeRooms.filter(room => room.status === "Allotted").length;
+
+        document.getElementById("singleAvailable").textContent =
+            singleAvailable;
+
+        document.getElementById("singleAllotted").textContent =
+            singleAllotted;
+
+        document.getElementById("doubleAvailable").textContent =
+            doubleAvailable;
+
+        document.getElementById("doubleAllotted").textContent =
+            doubleAllotted;
+
+        document.getElementById("deluxeAvailable").textContent =
+            deluxeAvailable;
+
+        document.getElementById("deluxeAllotted").textContent =
+            deluxeAllotted;
+
+    })
+    .catch(error => {
+        console.log("Error loading room availability:", error);
+    });
+</script>
+
+    
+
+</body>
+
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>THE SHIAORA | Food Menu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        .menu-section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .menu-section h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .menu-subtitle {
+            margin-bottom: 40px;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .food-card {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            text-align: left;
+            overflow: hidden;
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .food-card h2 {
+            margin-bottom: 10px;
+        }
+
+        .food-card p {
+            color: #555;
+        }
+
+        .food-price {
+            color: #b8860b !important;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .menu-category {
+            margin-top: 45px;
+            margin-bottom: 20px;
+            color: #b8860b;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 40px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            THE SHIAORA
+        </div>
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="rooms.html">
+                Rooms
+            </a>
+
+            <a href="booking.html">
+                Booking
+            </a>
+
+            <a href="restaurant.html">
+                Food Menu
+            </a>
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </nav>
+
+    </header>
+
+    <section class="menu-section">
+
+        <h1>
+            Food Menu
+        </h1>
+
+        <p class="menu-subtitle">
+            Enjoy delicious food at THE SHIAORA
+        </p>
+
+
+        <h2 class="menu-category">
+            Starters
+        </h2>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXb_Nd_vyEb7v2mWUNwIZmYMOholMQV0WKtrA_DUa0bg&s=10"
+                    alt="Paneer Tikka">
+
+                <h2>
+                    Paneer Tikka
+                </h2>
+
+                <p>
+                    Grilled paneer with spices and vegetables.
+                </p>
+
+                <p class="food-price">
+                    ₹220
+                </p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiy5b9lcXlC-uXbGx27rNTEPWTud6UiB0I6C78h6C3GA&s=10"
+                    alt="Chicken 65">
+
+                <h2>
+                    Chicken 65
+                </h2>
+
+                <p>
+                    Crispy spicy chicken served hot.
+                </p>
+
+                <p class="food-price">
+                    ₹280
+                </p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1DaRTIO5Vg5eyKfU1IrzPP95Zprn_AMqJE1trJ6V_3Q&s=10"
+                    alt="Veg Spring Rolls">
+
+                <h2>
+                    Veg Spring Rolls
+                </h2>
+
+                <p>
+                    Crispy rolls filled with fresh vegetables.
+                </p>
+
+                <p class="food-price">
+                    ₹180
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <h2 class="menu-category">
+            Main Course
+        </h2>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+
+                <img
+                    src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2025/5/8/fa70ff7c-e8d6-4e28-a258-4c94cf397f8c_349e2414-51ab-4d17-9e6f-26e14068f47f.jpg"
+                    alt="Veg Biryani">
+
+                <h2>
+                    Veg Biryani
+                </h2>
+
+                <p>
+                    Fragrant rice cooked with vegetables and spices.
+                </p>
+
+                <p class="food-price">
+                    ₹250
+                </p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://static.vecteezy.com/system/resources/thumbnails/067/013/503/small/chicken-biryani-with-golden-rice-in-traditional-foodgraphy-free-photo.jpg"
+                    alt="Chicken Biryani">
+
+                <h2>
+                    Chicken Biryani
+                </h2>
+
+                <p>
+                    Traditional aromatic chicken biryani.
+                </p>
+
+                <p class="food-price">
+                    ₹320
+                </p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Yx0ni8OuKb_YUP6p5xBG-au41-2W-5wyFZrbT3eFug&s=10"
+                    alt="Paneer Butter Masala">
+
+                <h2>
+                    Paneer Butter Masala
+                </h2>
+
+                <p>
+                    Soft paneer cooked in a rich creamy gravy.
+                </p>
+
+                <p class="food-price">
+                    ₹240
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <h2 class="menu-category">
+            Desserts
+        </h2>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLYCnirIj80qVnxoL51m8MpvMA_TI4tWciCG7IQzreag&s=10"
+                    alt="Gulab Jamun">
+
+                <h2>
+                    Gulab Jamun
+                </h2>
+
+                <p>
+                    Soft sweet dumplings served warm.
+                </p>
+
+                <p class="food-price">
+                    ₹100
+                </p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://i.3dmodels.org/uploads/preorder/ice_cream_sundae/ice_cream_sundae_1000_0001.jpg"
+                    alt="Ice Cream">
+
+                <h2>
+                    Ice Cream
+                </h2>
+
+                <p>
+                    Creamy ice cream with your choice of flavour.
+                </p>
+
+                <p class="food-price">
+                    ₹120
+                </p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6-2n16TO1_vymS1H4htG33txrqflmIIrVaGXy7ENGkA&s=10"
+                    alt="Chocolate Brownie">
+
+                <h2>
+                    Chocolate Brownie
+                </h2>
+
+                <p>
+                    Warm chocolate brownie served as a dessert.
+                </p>
+
+                <p class="food-price">
+                    ₹150
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <a href="index.html"
+           class="back-link">
+
+            ← Back to Home
+
+        </a>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 THE SHIAORA |
+            Hotel Management System
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
